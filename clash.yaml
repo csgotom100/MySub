@@ -14,39 +14,31 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: 01_HYSTERIA2_191_0737
+- name: 01_HYSTERIA2_191_0109
   type: hysteria2
   server: 62.210.70.191
-  port: 24667
+  port: 33221
   password: dongtaiwang.com
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 02_HYSTERIA2_node_0737
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::17
-  port: 22000
-  password: dongtaiwang.com
-  tls: true
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 03_HYSTERIA2_41_0737
+- name: 02_HYSTERIA2_41_0109
   type: hysteria2
   server: 137.175.82.41
-  port: 20022
+  port: 35678
   password: dongtaiwang.com
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 04_HYSTERIA2_42_0737
+- name: 03_HYSTERIA2_41_0109
   type: hysteria2
-  server: 137.175.82.42
-  port: 20022
+  server: 137.175.82.41
+  port: 25674
   password: dongtaiwang.com
   tls: true
   sni: bing.com
   skip-cert-verify: true
-- name: 05_HYSTERIA2_node_0737
+- name: 04_HYSTERIA2_node_0109
   type: hysteria2
   server: 2001:bc8:32d7:17b::4
   port: 22000
@@ -54,7 +46,7 @@ proxies:
   tls: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: 06_HYSTERIA2_node_0737
+- name: 05_HYSTERIA2_node_0109
   type: hysteria2
   server: 2001:bc8:32d7:17b::7
   port: 22000
@@ -67,22 +59,20 @@ proxy-groups:
   type: select
   proxies:
   - ⚡ 自动选择
-  - 01_HYSTERIA2_191_0737
-  - 02_HYSTERIA2_node_0737
-  - 03_HYSTERIA2_41_0737
-  - 04_HYSTERIA2_42_0737
-  - 05_HYSTERIA2_node_0737
-  - 06_HYSTERIA2_node_0737
+  - 01_HYSTERIA2_191_0109
+  - 02_HYSTERIA2_41_0109
+  - 03_HYSTERIA2_41_0109
+  - 04_HYSTERIA2_node_0109
+  - 05_HYSTERIA2_node_0109
   - DIRECT
 - name: ⚡ 自动选择
   type: url-test
   proxies:
-  - 01_HYSTERIA2_191_0737
-  - 02_HYSTERIA2_node_0737
-  - 03_HYSTERIA2_41_0737
-  - 04_HYSTERIA2_42_0737
-  - 05_HYSTERIA2_node_0737
-  - 06_HYSTERIA2_node_0737
+  - 01_HYSTERIA2_191_0109
+  - 02_HYSTERIA2_41_0109
+  - 03_HYSTERIA2_41_0109
+  - 04_HYSTERIA2_node_0109
+  - 05_HYSTERIA2_node_0109
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 🌍 全球直连
