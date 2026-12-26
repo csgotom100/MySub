@@ -1,5 +1,5 @@
-hysteria2://dongtaiwang.com@62.210.70.191:33221?insecure=1&allowInsecure=1&sni=bing.com#01_HYSTERIA2_191_0613
-hysteria2://dongtaiwang.com@38.174.184.194:35678?insecure=1&allowInsecure=1&sni=bing.com#02_HYSTERIA2_194_0613
-hysteria2://dongtaiwang.com@38.174.184.195:25674?insecure=1&allowInsecure=1&sni=bing.com#03_HYSTERIA2_195_0613
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000?insecure=1&allowInsecure=1&sni=www.microsoft.com#04_HYSTERIA2_node_0613
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::7]:22000?insecure=1&allowInsecure=1&sni=www.microsoft.com#05_HYSTERIA2_node_0613
+hysteria2://dongtaiwang.com@62.210.70.191:33221?insecure=1&allowInsecure=1&sni=bing.com#01_HYSTERIA2_191_1130
+hysteria2://dongtaiwang.com@38.174.184.194:35678?insecure=1&allowInsecure=1&sni=bing.com#02_HYSTERIA2_194_1130
+hysteria2://dongtaiwang.com@38.174.184.195:25674?insecure=1&allowInsecure=1&sni=bing.com#03_HYSTERIA2_195_1130
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::4]:22000?insecure=1&allowInsecure=1&sni=www.microsoft.com#04_HYSTERIA2_node_1130
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::7]:22000?insecure=1&allowInsecure=1&sni=www.microsoft.com#05_HYSTERIA2_node_1130
